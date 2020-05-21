@@ -5,4 +5,4 @@
 * Deployment
 * Local testing (WIP)
 ### API Reference
-* `sendEmail()`
+* `sendEmail()` (WIP)
