@@ -3,6 +3,6 @@
 ## Technical Documentation
 ### Set-up
 * Deployment
-* [Local testing (WIP)](/Local-Testing)
+* [Local testing (WIP)](https://github.com/karannavani/findadelivery/wiki/Local-Testing)
 ### API Reference
 * `sendEmail()` (WIP)
