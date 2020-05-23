@@ -12,3 +12,23 @@ Select **Yes**
 
 ## Starting the emulator
 `firebase emulators:start`
+
+## Testing via the frontend locally
+In development mode, the frontend is configured to speak to the emulator database, instead of the live production database.
+
+This is configured in app.module.ts in the `providers` array as: 
+```
+    {
+      provide: SETTINGS,
+      useValue: environment.production
+        ? undefined
+        : {
+            host: 'localhost:8080',
+            ssl: false,
+          },
+    }
+```
+
+You shouldn't have the need to change this configuration unless you want to explicitly use local with the production database.
+
+To ensure that the client and the emulator work correctly together, make sure to *sign out* if you are already logged in and then sign back in so that the local database can create your user record.
