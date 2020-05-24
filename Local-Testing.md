@@ -11,6 +11,12 @@ Just press enter (select the default) for the rest UNTIL you are prompted with
 Select **Yes**
 
 ## Starting the emulator
+Before starting the emulator, you will need to generate a file with the API keys that any Firebase Functions might be using. You can do this by running the following command in /functions:
+`firebase functions:config:get > .runtimeconfig.json`
+
+You should see a JSON file with secrets be created in your directory. THIS FILE SHOULD NEVER BE COMMITTED.
+
+Once you have the file ready, you can start the emulator with: 
 `firebase emulators:start`
 
 ## Testing via the frontend locally
