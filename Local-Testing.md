@@ -1,5 +1,6 @@
 ## Setting up the emulator
 Go to the functions folder, make sure you have the Firebase CLI installed and then initialise the Firebase emulator with
+
 `firebase init emulators`
 
 You will be prompted with the following questions as part of the setup:
@@ -12,11 +13,13 @@ Select **Yes**
 
 ## Starting the emulator
 Before starting the emulator, you will need to generate a file with the API keys that any Firebase Functions might be using. You can do this by running the following command in /functions:
+
 `firebase functions:config:get > .runtimeconfig.json`
 
-You should see a JSON file with secrets be created in your directory. THIS FILE SHOULD NEVER BE COMMITTED.
+You should see a JSON file with secrets be created in your directory. **THIS FILE SHOULD NEVER BE COMMITTED.** It should already be part of the .gitignore found in /backend, but stay vigilant.
 
-Once you have the file ready, you can start the emulator with: 
+Once you have the JSON with the secrets ready, you can start the emulator with:
+
 `firebase emulators:start`
 
 ## Testing via the frontend locally
