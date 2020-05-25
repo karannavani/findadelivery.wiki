@@ -1,3 +1,10 @@
+## Requirements
+* Java SDK 8 or above - Recommend installing [SDKMAN](https://sdkman.io/install) and running:
+
+`sdk install java`
+
+* Node - version that matches what's specified in the package.json. Recommend installing nvm to allow flexible switching.
+
 ## Setting up the emulator
 Go to the functions folder, make sure you have the Firebase CLI installed and then initialise the Firebase emulator with
 
